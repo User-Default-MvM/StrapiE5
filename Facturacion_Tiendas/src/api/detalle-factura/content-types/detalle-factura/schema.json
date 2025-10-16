@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "detalle_facturas",
+  "info": {
+    "singularName": "detalle-factura",
+    "pluralName": "detalle-facturas",
+    "displayName": "Detalle_Factura"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "FK_producto": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::producto.producto",
+      "inversedBy": "FK_detalle_facturas"
+    },
+    "Cantidad": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "Precio_Unitario": {
+      "type": "decimal",
+      "required": true,
+      "min": 1
+    },
+    "Subtotal": {
+      "type": "decimal",
+      "min": 1,
+      "required": true
+    },
+    "FK_factura": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::factura.factura",
+      "inversedBy": "FK_detalle_facturas"
+    }
+  }
+}

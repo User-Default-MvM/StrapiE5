@@ -1,0 +1,59 @@
+# GET http://127.0.1.1:1337/api/productos
+# GET http://127.0.1.1:1337/api/detalle-facturas?populate=*
+# GET http://127.0.1.1:1337/api/facturas?populate=*
+
+POST http://localhost:1337/api/facturas/new-producto
+Authorization: bearer 79c622f6fab591fbc1db9f9cafb8eb413ede5ed8596215940357b48c0979245e3a26ea50d36c9fae47cdde857f9102bf150d80293ea7cf73bbcacf6780bcb86f9c54fd81b6004e1e4775c9742ef88c2aee157992f3740e0e13c61b1a4f28d6b5e3383f2a54a4198b9502909923b84b348e1e51bc9a2a6ada932b2e555e76cacf
+Content-Type: application/json
+
+{
+    "producto": [
+        {
+            "ProductName":"Arroz",
+            "compraProudct":1
+        },
+        {
+            "ProductName":"Pasta",
+            "compraProudct":1
+        }
+    ],
+    "cajero": "1",
+    "cliente": "1",
+    "vendedora": "1"
+}
+
+
+
+# productos
+
+    #   "documentId": "l1deaq9f8d527lq4vnksch4n",
+    #   "Name": "Arroz",
+
+    #         "documentId": "fqlwbi5znvr567htfeiur9us",
+    #   "Name": "Pasta",
+
+# cajeros
+    #   "documentId": "pzjkxuhauyxs3f1943r11kst",
+    #   "Name": "Miguel",
+
+    #   "documentId": "g6vfnj4nthta6y89tg4vrgve",
+    #   "Name": "Valentina",
+
+    #   "documentId": "cypuks9kmm0v69n5c7105xiz",
+    #   "Name": "Esteban",
+
+# clientes
+    # "documentId": "uc5jfkilfr2hgzcxiqg99wst",
+    # "Name": "Miguel",
+
+
+# vendedoras
+
+    #   "documentId": "camlwzwxd361rtif39lwcmcn",
+    #   "Name": "Andrea",
+
+    #   "documentId": "y6ifqip4nwqp8jwd9kzp53r6",
+    #   "Name": "Brayan",
+
+    #   "documentId": "wcrvo5x53xqkvmiq4wngvcze",
+    #   "Name": "Mateo",

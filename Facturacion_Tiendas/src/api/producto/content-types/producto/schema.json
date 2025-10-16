@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "productos",
+  "info": {
+    "singularName": "producto",
+    "pluralName": "productos",
+    "displayName": "Producto",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true
+    },
+    "Description": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "Price": {
+      "type": "decimal",
+      "required": true,
+      "max": 1000000,
+      "min": 1
+    },
+    "Stock": {
+      "type": "integer",
+      "required": true,
+      "max": 1000,
+      "min": 0
+    },
+    "FK_detalle_facturas": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::detalle-factura.detalle-factura",
+      "mappedBy": "FK_producto"
+    },
+    "Iva": {
+      "type": "decimal",
+      "required": true
+    }
+  }
+}
